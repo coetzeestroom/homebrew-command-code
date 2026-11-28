@@ -1,8 +1,8 @@
 class CommandCode < Formula
   desc "AI coding agent that runs in your terminal"
   homepage "https://www.npmjs.com/package/command-code"
-  url "https://registry.npmjs.org/command-code/-/command-code-1.93.4.tgz"
-  sha256 "13eb633029ba1c5359c69ec05debb5e1a604ba0c065ad404f384735480c56ad6"
+  url "https://registry.npmjs.org/command-code/-/command-code-1.93.5.tgz"
+  sha256 "5eee41d0819d801a746fcabca667db62975bd1591348259141fcbf33aa407f2c"
   license "MIT"
 
   depends_on "node@22"
